@@ -1,4 +1,4 @@
-1. Home
+[Home](https://github.com/AngelCDexcom/testDocumentation/wiki/Git-Strategy)
 2. Installation
 3. Domain
 4. CmsMethods
